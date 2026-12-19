@@ -1,0 +1,25 @@
+# Curated public repository: local work areas and native data stay untracked.
+*
+!.gitignore
+!README.md
+!LICENSE
+!docs/
+!docs/**
+!atlas/
+!atlas/**
+
+# Always exclude credentials and native MapGIS data, including nested copies.
+**/.env
+**/.env.*
+**/*.token
+**/*.pem
+**/*.key
+**/credentials*.json
+**/*.WT
+**/*.WL
+**/*.WP
+**/*.wt
+**/*.wl
+**/*.wp
+**/__pycache__/
+**/.pytest_cache/
